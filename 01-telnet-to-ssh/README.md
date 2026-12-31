@@ -61,7 +61,7 @@ telnet 192.168.56.101
 
 Port 22 (SSH) remains `open` for remote administration.
 
-<!-- Screenshot: ![Port 23 closed](verificacion.png) -->
+![Port 23 closed](verificacion.png)
 
 ## 5. Residual Risk and Recommendations
 
