@@ -30,8 +30,7 @@ sudo nmap -n -sV -p 23 192.168.56.101
 ## 2. Evidence
 
 I captured traffic in Wireshark with the filter `tcp.port == 23` while logging in over Telnet. Using *Follow TCP Stream*, I could read the username and password in plain text.
-
-<!-- Screenshot: ![Password visible in Telnet traffic](telnet.png) -->
+![Password visible in Telnet traffic](telnet.png)
 
 **Impact:** anyone able to capture traffic between the client and the server can steal the credentials. This affects confidentiality.
 
